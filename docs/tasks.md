@@ -26,6 +26,12 @@
 - [ ] Production serving: Express serves the built frontend on the same port (D8)
 
 ## 4. Browser core
+- [ ] App shell: three-column layout (tree, document, table of contents) and React Router routes where the URL holds the file path (R16, R19)
+- [ ] Test app shell: route opens the file from the URL, and the layout renders all three columns
+- [ ] Missing or unreadable file: show a message and a link to the first file, including when the open file is deleted (R21)
+- [ ] Test missing-file handling in the browser and 404 responses from the Content API
+- [ ] Empty content directory: show a message in the tree and document areas (R22)
+- [ ] Test empty-directory handling
 - [ ] Browser API client: wrapper for the server endpoints and SSE stream
 - [ ] Test API client against mocked responses
 - [ ] Browser state store: save and restore last file and scroll position in localStorage (D5, R19)

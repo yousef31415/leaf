@@ -22,6 +22,10 @@ Serve a directory tree of Markdown files through a web interface for browsing an
 - R17. Math rendering is out of scope.
 - R18. The user can search the text of all `.md` files in the content directory and open a matching file from the results.
 
+## Errors
+- R21. If a file is missing or cannot be read, the document area shows a clear message and a link back to the first file in the tree. If the open file is deleted, the same message is shown.
+- R22. If the content directory has no `.md` files, the app starts and shows a message saying so in the tree and document areas.
+
 ## State
 - R19. The app remembers the last opened file and its scroll position between visits. This state is stored in the browser, not on the server.
 - R20. Config is read from the config file.
