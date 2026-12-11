@@ -1,10 +1,13 @@
 # Tasks
 
 ## 1. Project setup
-- [ ] Create `app/` with `client/` and `server/` folders
-- [ ] Set up TypeScript for both packages
-- [ ] Set up Vitest for both packages
-- [ ] Set up the Vite dev server with a proxy to the Express server (D4)
+- [*] Create `app/` with `client/` and `server/` folders
+- [*] Add `.gitignore` for `node_modules/` and `dist/` (keep `package-lock.json` tracked)
+- [*] Set up TypeScript for both packages
+- [*] Set up Vitest for both packages
+- [*] Set up oxlint with the React plugin enabled (rules-of-hooks and exhaustive-deps)
+- [*] Set up Prettier for formatting, with `lint` and `format` scripts in the root workspace
+- [*] Set up the Vite dev server with a proxy to the Express server (D4)
 
 ## 2. Server core
 - [ ] Config loader: read the JSON config from the CLI argument, or from `~/.config/leaf/config.json` as fallback (D2, R4, R20)
